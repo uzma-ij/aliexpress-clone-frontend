@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+* {
+    margin:0;
+    font-family: Arial;
+    border: border-box;
+}
+
+.navbar {
+    height: 72px;
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+
+}
+header {
+    align-items: center;
+    align-content: center;
+}
+#logo {
+    width: 208px;
+    height: 64px;
+    margin-right: 48px;
+}
+ 
+.nav-search-container {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 50px;
+    padding: 5px;
+    width: 350px; 
+   height: 35px;
+   position: relative;
+   margin-right: 48px;
+}
+
+.search_bar {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 50px;
+}
+
+
+
+.search_button {
+    background-color: #f53a53; 
+    border: none;
+    border-radius: 50px;
+    padding: 10px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+  
+
+}
+
+.scan {
+    width: 24px;
+    height: 24px;
+}
+
+.download-app {
+    display: flex;
+    align-items: center;
+    
+    font-size: 12px;
+}
+
+#qr-scan {
+    margin-right: 5px;
+   
+}
+
+.converter {
+    display: flex;
+    align-items: center;
+    margin-left: 48px;
+    margin-right: 48px;
+    gap:5px;
+}
+
+#pkr {
+    font-weight: bold;
+}
+
+.signin {
+    margin-right: 48px;
+    display: flex;
+    align-items: center;
+    gap:5px;
+}
+
+.cart {
+    display: flex;
+    gap:5px;
+}
+
+.header-part2 {
+    background-color: #222;
+    height: 60px;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    color: white;
+}
+
+.categories {
+
+    display: flex;
+    align-items:center;
+    align-content: space-evenly;
+    border-radius: 50px;
+    background-color:grey;
+    padding: 5px;
+    width: 256px; 
+   height: 35px;
+   position: relative;
+   margin-right: 40px;
+ 
+
+}
+.categories  >i {
+    padding-left: 20px;
+    padding-right: 5px;
+
+}
+.categories  >p {
+    margin-right: 50px;
+}
+.paraelements{
+    
+    display: flex;
+}
+.para {
+    margin-left: 45px;
+}
+
+.shop-by-categories {
+    
+    height:505px;
+   
+    background-color:#F5F5F5;
+    margin-top:32px;
+    
+}
+.firstrow {
+display: flex;
+justify-content: space-evenly;
+margin-top: 20px;
+}
+
+.shop-by-categories >p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    font-weight: bold;
+    font-size: 28px;
+
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: white;
+   
+    margin-bottom: 10px;
+}
+
+
+#c1 {
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/Sa60c45c7822f4b90a3b3933121fbbcbcN/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+
+#c2 {
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/S09f53523788f4b7f82a56e8bc7684b1dh/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+#c3 {
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/Sf590feda1750435a920b49ca09f75220W/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+#c4 {
+    
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/S3b6c9b38f6a84e648d61204846191266t/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+#c5{
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/Sc0cb08e3bd4b47da878b33a265df50e66/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+#c6{
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/S430d82a8342b4cac909fc95d877ad6e1x/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+
+#c7{
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/S8d22e67f26b546478403f0b427d8cd19j/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+#c8{
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/S90581ba5eaf64a51a3d78145b46a9164L/440x440.jpg_480x480.jpg_.webp");
+    background-size: cover;
+}
+#c9{
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/S44f59311d0f7498f8a1d5c997e854dd0i/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+#c10{
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/S4731795737da45c09cc23bbc25f1bdf1I/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+#c11{
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/S1a23b2690ccb4bf184a36abfe2b84e10A/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+#c12{
+    background-image: url("https://ae-pic-a1.aliexpress-media.com/kf/S1d99ec8263754e49a138aa37ac6585f4E/440x440.png_480x480.png_.webp");
+    background-size: cover;
+}
+
+.secondrow {
+   
+   
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 70px;
+}
+
+.moretolove {
+    font-size: 20px;
+    font-weight: bold;
+margin-left: 200px;
+    margin-top: 20px;
+}
+
+.main-page {
+    display: flex;
+    margin-left: 200px;
+ margin-top: 2px;
+}
+.item {
+    display: flex;
+    flex-direction: column;
+    height: 305px;
+    width: 214px;
+    
+}
+
+.picture {
+    width: 200px;
+    height: 200px;
+    border-radius: 16px;
+    background-color: white;
+}
+
+.item:nth-of-type(1) .picture {
+    background-image: url('https://th.bing.com/th?id=OIP.mNcR45ZaAuxavw6ptQoJdgHaEo&w=316&h=197&c=8&rs=1&qlt=90&r=0&o=6&dpr=1.4&pid=3.1&rm=2');
+    background-size: cover;
+   
+  }
+  .item:nth-of-type(2) .picture{
+    background-image: url('https://th.bing.com/th/id/OIP.DE9CkHZ9XyiCAMxsi4j9pgAAAA?w=185&h=186&c=7&r=0&o=5&dpr=1.4&pid=1.7');
+    background-size: cover;
+   
+  }
+  .item:nth-of-type(3) .picture{
+    background-image: url('https://th.bing.com/th/id/OIP.eRGq8kHplWcIwtxhnkcwuAHaJP?w=188&h=235&c=7&r=0&o=5&dpr=1.4&pid=1.7');
+    background-size: cover;
+   
+  }
+  .item:nth-of-type(4) .picture {
+    background-image: url('https://th.bing.com/th/id/OIP.YBzxeFlOxzuL8ukeHgVEHwHaHa?w=188&h=189&c=7&r=0&o=5&dpr=1.4&pid=1.7');
+    background-size: cover;
+   
+  }
+  .item:nth-of-type(5) .picture{
+    background-image: url('https://th.bing.com/th/id/OIP.FbYdbJR69x5ZqbKUg1H-_AHaHa?w=207&h=207&c=7&r=0&o=5&dpr=1.4&pid=1.7');
+    background-size: cover;
+   
+  }
+  
+  .mpara1{
+    font-size: 14px;
+    margin-top: 8px;
+  }
+  .mpara2 {
+    margin-top: 2px;
+    color: grey;
+  }
+  .mpara3{
+    font-weight: bold;
+    margin-top: 2px;
+  }
+
+  .mpara4 {
+    font-weight: 700;
+    color: #fd384f;
+    margin-top: 2px;
+  }
+
+  a {
+    text-decoration: none; 
+    color: inherit;       
+  }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div>
+                <img class="div_img" id="logo" src="https://th.bing.com/th/id/OIP.Rus8soirZ-rLa3um4D5-fwHaE8?w=276&h=184&c=7&r=0&o=5&dpr=1.4&pid=1.7">
+            </div>
+            <div class="nav-search-container">
+                <input type="text" class="search_bar" placeholder="earbuds bluetooth">
+               <!-- <img class="scan" src="scan.avif" /> -->
+                <button class="search_button">
+                    <i id="search" class="fa-solid fa-magnifying-glass"></i>
+                </button>
+             </div>
+             <div class="download-app">
+                <i id="qr-scan" class="fa-solid fa-qrcode"></i>
+                <div >
+                    <p>Download the</p>
+                    <p>AliExpress app</p>
+                </div>
+               <div class="converter">
+                <i class="fa-regular fa-user"></i>
+                <div>
+                    <p>EN/</p> 
+                    <p id="pkr">PKR</p>
+                </div>
+                   
+               </div>
+               <div class="signin">
+                <i class="fa-regular fa-user"></i>
+                <div>
+                    <p>Welcome</p> 
+                    <p id="pkr">Sign in/Register</p>
+                </div>
+                   
+               </div>
+               <div class="cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <div>
+                    <p style="font-weight: bold;">Cart</p>
+                </div>
+                   
+               </div>
+             </div>
+            </div>
+       
+            </header>
+       <div class="header-part2">
+           <div class="categories">
+            <i class="fa-solid fa-list"></i>
+            <p>ALL Categories</p>
+            <i class="fa-solid fa-angle-down"></i>
+           </div>
+           <div class="paraelements">
+            <p style="color:red;font-weight: bold;">3 from US $2.99</p>
+            <p class="para">Choice</p>
+            <p class="para">SuperDeals</p>
+            <p class="para">Plus</p>
+            <p class="para">New</p>
+            <p class="para">AliExpress Business</p>
+            <p class="para">More</p>
+        </div>
+       </div>
+           </header>
+           <div class="shop-by-categories">
+            <p>Shop by categories</p>
+           <div class="firstrow">
+            <a href="https://www.aliexpress.com/p/calp-plus/index.html?spm=a2g0o.home.category.27.650c76dbtQPc0i&osf=category_navigate_newTab2&queryFrom=kingKong&categoryTab=consumer_electronics">
+               <div id="c1" class="circle">
+                </div>
+                <p>sports & </p>
+                <p>entertainment</p>
+              
+            </a>
+            <a href="#">
+               <div id="c2" class="circle" ></div>
+               <p>Babies and Kids</p>
+            </a>
+              <a href="#">
+                <div id="c3" class="circle"></div>
+                <p>Pet Supplies</p>
+              </a>
+           <a href="#">
+            <div id="c4" class="circle"></div>
+            <p>Home and Garden</p>
+           </a>  
+           <a href="#">
+            <div id="c5" class="circle"></div>
+            <p>Home appliances</p>
+           </a>
+               <a href="#">
+                <div id="c6" class="circle"></div>
+                <p>shoes</p>
+               </a>
+               
+              
+           </div> 
+           <div class="secondrow">
+            <a href="#">
+                <div id="c7" class="circle"></div>
+                <p>Furniture</p>
+            </a>
+            <a href="#">
+                <div id="c8" class="circle"></div>
+                <p>Acessories</p>
+            </a>
+            <a href="#">
+                <div id="c9" class="circle"></div>
+                <p>Toys & Games</p>
+            </a>
+            <a href="#">
+                <div id="c10" class="circle"></div>
+                <p>Women's clothing</p>
+            </a>
+            <a href="#">
+                <div id="c11" class="circle"></div>
+                <p>Men's clothing</p>
+            </a>
+            <a href="#">
+                <div id="c12" class="circle"></div>
+                <p>Education</p>
+            </a>
+           
+           </div>
+           </div>
+        
+            <p class="moretolove">More to Love</p>
+       
+            <div class="main-page">
+             <a href="#" class="item">
+               <div class="picture">
+
+               </div>
+               <p class="mpara1">Mens sneaker</p>
+               <p class="mpara2">27 sold</p>
+               <p class="mpara3">PKR 1,481</p>
+               <p class="mpara4">Extra 5% off with coins</p>
+             </a>
+             <a href="#" class="item">
+                   <div class="picture">
+
+                   </div>
+                   <p class="mpara1">Shoes men new trend</p>
+                   <p class="mpara2">1,000+ sold</p>
+                   <p class="mpara3">PKR 1,44</p>
+                   <p class="mpara4">Extra 15% off with coins</p>
+             </a>
+             <a href="#"  class="item">
+                  <div class="picture"></div> 
+                  <p class="mpara1">Summer new men's clothing</p>
+                  <p class="mpara2">16 sold</p>
+                  <p class="mpara3">PKR 479 </p>
+                  <p class="mpara4">Drops to PKR 450</p>
+             </a>
+
+             <a href="#" class="item">
+                 <div class="picture"> </div>
+                 <p class="mpara1">New Women tote bag shoulder</p>
+                 <p class="mpara2">119 sold</p>
+                 <p class="mpara3">PKR 189 </p>
+                 <p class="mpara4">Drops to PKR152</p>
+             </a>
+
+             <a href="#" class="item">
+                   <div class="picture"></div>
+                   <p class="mpara1">LED Mini Night Light Book Light</p>
+                   <p class="mpara2">900+ sold</p>
+                   <p class="mpara3">PKR 564</p>
+                   <p class="mpara4">Extra 25% off with coins</p>
+             </a>
+            </div>
+</body>
+</html>

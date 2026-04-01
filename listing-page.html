@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <Style>
+        .container {
+    margin-top: 16px;
+    margin-left: 30px;
+    margin-right: 30px;
+    height: 826px;
+    display:flex;
+    flex-direction:row;
+   
+}
+.slider-wrap{
+   width: 55px;
+   flex-direction: row;
+   overflow-y: scroll;
+   height: 382px;
+   scrollbar-width: none;  
+
+}
+.slider-item {
+    margin-top: 16px;
+    width: 54px;
+    height: 54px;
+    border-radius:8px;
+}
+
+.slider-item:hover {
+    box-shadow: 0 0 0 1px black; /* Creates the black outline outside */
+}
+.slider-item:nth-of-type(1)  {
+   margin-top: 0px;
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/S66a059fef63f461c98b948d20e089ee1Q.jpg_80x80.jpg_.webp');
+    background-size: cover;
+}
+.slider-item:nth-of-type(2)  {
+   
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/S27e2816ae94944caa0bc728d957955d8e.jpg_80x80.jpg_.webp');
+    background-size: cover;
+}
+
+.slider-item:nth-of-type(3)  {
+   
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/S853c63a0e1ba429aaef7eb2ee1d73ccf5.jpg_80x80.jpg_.webp');
+    background-size: cover;
+}
+
+.slider-item:nth-of-type(4)  {
+   
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/S41c19325d7c44e68a0dbc19a176169cfo.jpg_80x80.jpg_.webp');
+    background-size: cover;
+}
+
+.slider-item:nth-of-type(5)  {
+   
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/S3501a0e193474e18839d482ba1f8d8afZ.jpg_80x80.jpg_.webp');
+    background-size: cover;
+}
+
+.slider-item:nth-of-type(6)  {
+   
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/S7e2788ef3a544d60a9251262cd60922cD.jpg_80x80.jpg_.webp');
+    background-size: cover;
+}
+
+.image-view{
+ width: 382px;
+ height: 382px;
+ border-radius: 10px;
+ background-image: url('https://th.bing.com/th/id/OIP.BZqcLK2tVluZuCjWwuO0ngHaHa?w=218&h=218&c=7&r=0&o=5&dpr=1.4&pid=1.7');
+ background-size: cover;
+ margin-left: 10px;
+}
+
+.info {
+    width: 550px;
+    height: 826px;
+    margin-left: 25px;
+    
+    font-family: T Norms Pro, Open Sans, Roboto, Arial, Helvetica, sans-serif, SimSun;
+    display: flex;
+    flex-direction: column;
+}
+
+.price {
+    font-weight:800;
+    font-size: 35px;
+    
+}
+
+.price-tag {
+    display: flex;
+}
+
+.price-tag span:first-child {
+    text-decoration:  line-through;
+    margin-right: 5px;
+    color: grey;
+    font-size: 20px ;
+}
+
+.price-tag span:last-child {
+    color: red;
+    font-size: 20px ;
+}
+.text-line {
+    color: grey;
+    font-size: 12px;
+}
+
+.product-title {
+    color:black;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.rating-container {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: 14px; 
+}
+
+.star-rating {
+    display: inline-block;
+    margin-right: 8px; 
+}
+
+.star {
+    font-size: 18px; 
+    color: black;
+}
+
+.star.half {
+    position: relative;
+    display: inline-block;
+}
+
+.star.half::before {
+    content: '\2605'; 
+    position: absolute;
+    left: 0;
+    width: 50%;
+    overflow: hidden;
+    color: black; 
+    z-index: 1;
+}
+
+.star.half {
+    color: lightgray; 
+}
+
+.rating-text {
+    margin-left: 5px; 
+}
+
+.separator {
+    margin: 0 8px; 
+    color: #888;
+}
+
+.sales-text {
+    color: #666; 
+}
+
+hr {
+    border: none;           
+    height: 1.5px;           
+    background-color: rgb(207, 200, 200); 
+    margin: 20px 0;    
+}
+
+.shoe-color{
+    font-weight: 700;
+    
+}
+
+.item-box{
+       display: flex;
+       margin-bottom: 10px;
+}
+
+.item{
+   margin-top: 10px;
+    width: 58px;
+    height: 58px;
+    background-color: rgb(228, 227, 227);
+    margin-right: 6px;
+    border-radius: 6px;
+}
+
+
+.item:nth-of-type(1) {
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/S55e71e8122394942bc17163c48f1331cw.jpg_120x120.jpg_.webp');
+    background-size: cover;
+}
+.item:nth-of-type(2) {
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/Se663b698aacc4649b355810490c945e5I.jpg_120x120.jpg_.webp');
+    background-size: cover;
+}
+.item:nth-of-type(3) {
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/S1bda8dac715c4c94a0a4b640a075b1acg.jpg_120x120.jpg_.webp');
+    background-size: cover;
+}
+.item:nth-of-type(4) {
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/Se663b698aacc4649b355810490c945e5I.jpg_120x120.jpg_.webp');
+    background-size: cover;
+}
+.item:nth-of-type(5) {
+    background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/Sd11188db6d1442bf85cee16620f4412dv.jpg_120x120.jpg_.webp');
+    background-size: cover;
+}
+
+.item:hover {
+    box-shadow: 0 0 0 1px black; 
+}
+.shoe-size{
+    margin-top: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+   
+}
+
+.shoe-size-box{
+    width:534px;
+    height: 47px;
+  display: flex;
+    margin-top: 10px;
+    margin-bottom: 20px;
+   
+}
+.box{
+    width: 64px;
+    height: 39px;
+    border-radius: 5px;
+    margin-right: 10px;
+    border: 2px solid rgb(193, 192, 192); 
+  align-items: center;
+  align-content: center;
+  padding-left: 10px;
+}
+.box:hover {
+    box-shadow: 0 0 0 2px black; 
+
+}
+
+li{
+    margin-bottom: 10px;
+}
+    </Style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+    <div class="container">
+        <div class="slider-wrap">
+        <div class="slider-item"></div>
+        <div class="slider-item"></div>
+        <div class="slider-item"></div>
+        <div class="slider-item"></div>
+        <div class="slider-item"></div>
+            <div class="slider-item"></div>
+        </div>
+        <div class="image-view"></div>
+        <div class="info">
+         <span class="price">PKR135</span>
+         <div class="price-tag">
+            <span>PKR313</span>
+            <span>57% off</span>
+         </div>
+         <span class="text-line">Price shown before tax丨Extra 6% off with coin</span>
+          <span class="product-title">Shoes men new trend men's shoes breathable lace-up running shoes Korean version light casual sports shoes</span>
+          <div class="rating-container">
+            <div class="star-rating">
+              <span class="star full">&#9733;</span>
+              <span class="star full">&#9733;</span>
+              <span class="star full">&#9733;</span>
+              <span class="star full">&#9733;</span>
+              <span class="star half">&#9733;</span> <!-- Half Star -->
+            </div>
+            <span class="rating-text">
+              <strong>4.4</strong> 126 Reviews
+            </span>
+            <span class="separator"> | </span>
+            <span class="sales-text">1,000+ sold</span>
+          </div>
+          <hr>
+          <span class="shoe-color">Color: blue</span>
+          <div class="item-box">
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+          </div>
+          <span class="shoe-size">Shoe Size: 39</span>
+          <div class="shoe-size-box">
+            <div class="box">39</div>
+            <div class="box">40</div>
+            <div class="box">41</div>
+            <div class="box">42</div>
+            <div class="box">43</div>
+            <div class="box">44</div>
+          </div>
+          <hr>
+          <span class="shoe-color">Product sellpoints</span>
+          <div>
+            <ul>
+                <li >Versatile Casual Style:With a solid pattern and a sleek design, these sneakers are versatile enough for various casual settings, from running errands to social gatherings</li>
+                <li>True-to-Size Fit:Designed to fit true to size, these sneakers offer a reliable fit, ensuring a comfortable stride for all-day wear.</li>
+                <li>Durable Rubber Outsole:Equipped with a robust rubber outsole, these sneakers provide excellent traction and durability for daily wear.</li>
+                <li>Walking Shoes For Europe|Adidas Men Shoes Sale|Breathable Mesh Upper:Crafted with a mesh upper, these sneakers ensure optimal breathability, keeping your feet cool during spring/autumn runs.</li>
+                <li>Lightweight Design:The lightweight construction of these running shoes makes them ideal for business casual wear, offering comfort without bulk.</li>
+            </ul>
+          </div>
+        </div>
+    </div>
+</body>
+</html>
